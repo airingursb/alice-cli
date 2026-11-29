@@ -30,7 +30,7 @@ fi
 
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-echo "Downloading $name…"
+echo "Downloading ${name}…"
 curl -fsSL "$base/$name" -o "$tmp/$name"
 curl -fsSL "$base/SHA256SUMS" -o "$tmp/SHA256SUMS"
 
