@@ -28,9 +28,9 @@ export ALICE_TOKEN=<key>    # agents and CI
 
 ```sh
 alice todo list
-alice todo add "周五前交 Q3 预算 @小王 !高"
-alice todo status A-128 in_progress
-alice todo comment A-128 "已经发给财务"
+alice todo add "明天下午 3 点前交预算 p1 #工作"
+alice todo status A-128 进行中
+alice todo comment add A-128 "已经发给财务"
 alice context today --budget 4k     # context for an agent
 alice --help
 ```
